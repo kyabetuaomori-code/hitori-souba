@@ -1,35 +1,35 @@
 {
-  "updated_at": "2026-11-30T05:19:25.941526Z",
+  "updated_at": "2026-11-30T17:13:36.557850Z",
   "readings": {
     "nikkei_futures": {
       "label": "日経225先物",
-      "value": 59960.0,
-      "change": 990.0,
-      "pct": 1.68
+      "value": 60130.0,
+      "change": 1160.0,
+      "pct": 1.97
     },
     "usdjpy": {
       "label": "USD/JPY",
-      "value": 159.53,
-      "change": 0.25,
-      "pct": 0.16
+      "value": 159.7,
+      "change": 0.42,
+      "pct": 0.26
     },
     "vix": {
       "label": "VIX",
-      "value": 23.81,
-      "change": -2.99,
-      "pct": -11.16
+      "value": 22.57,
+      "change": -1.24,
+      "pct": -5.21
     },
     "us10y": {
       "label": "米10年債利回り",
-      "value": 0.49,
-      "change": 0.01,
-      "pct": 1.82
+      "value": 0.5,
+      "change": 0.0,
+      "pct": 0.73
     },
     "gold": {
       "label": "金 (NY先物)",
-      "value": 3699.2,
-      "change": 59.6,
-      "pct": 1.64
+      "value": 3657.8,
+      "change": 18.2,
+      "pct": 0.5
     }
   }
 }
