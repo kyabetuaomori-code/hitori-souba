@@ -1,17 +1,17 @@
 {
-  "updated_at": "2026-12-25T03:56:57.981031Z",
+  "updated_at": "2026-12-25T11:17:32.740481Z",
   "readings": {
     "nikkei_futures": {
       "label": "日経225先物",
-      "value": 60955.0,
-      "change": 10.0,
-      "pct": 0.02
+      "value": 60735.0,
+      "change": -210.0,
+      "pct": -0.34
     },
     "usdjpy": {
       "label": "USD/JPY",
-      "value": 161.85,
-      "change": 0.04,
-      "pct": 0.03
+      "value": 161.8,
+      "change": -0.01,
+      "pct": -0.01
     },
     "vix": {
       "label": "VIX",
