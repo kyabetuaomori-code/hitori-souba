@@ -1,11 +1,11 @@
 {
-  "updated_at": "2027-01-01T04:44:24.568678Z",
+  "updated_at": "2027-01-01T13:14:13.474618Z",
   "readings": {
     "usdjpy": {
       "label": "USD/JPY",
-      "value": 162.86,
-      "change": 0.44,
-      "pct": 0.27
+      "value": 162.55,
+      "change": 0.12,
+      "pct": 0.08
     },
     "vix": {
       "label": "VIX",
